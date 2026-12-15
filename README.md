@@ -1,12 +1,20 @@
-# Labor City — RFCs & ADRs
+# Labor City — RFCs
 
-Where games are born.
+[![Labor City](https://raw.githubusercontent.com/labor-city/.github/main/profile/assets/labor-city.svg)](https://labor.city/)
 
-Cross-project decisions and public architectural proposals. Product-specific decisions belong in their respective repositories. Private business plans and unreleased GDDs must not be published here.
+Public cross-project technical proposals and architecture decisions for an independent game development ecosystem.
+
+## Index
 
 | RFC | Title | Status |
 | --- | --- | --- |
-| 000 | Template | — |
-| 001 | Independent games ecosystem and platform boundary | Proposed |
+| [000](RFC-000-template.md) | Template | Reference |
+| [001](RFC-001-independent-games-ecosystem.md) | Independent games ecosystem and platform boundary | Proposed |
 
-Copy RFC-000-template.md, open a PR, discuss, record approval, then implement.
+## Decision process
+
+Copy the template, describe the context, alternatives, trade-offs, risks and acceptance criteria. Open a pull request for discussion. Record approval explicitly before implementation. Revisit decisions through a superseding RFC rather than rewriting history.
+
+Product-specific ADRs belong in their game repositories. Private GDDs, commercial plans and credentials do not belong here.
+
+[Engineering standards](https://github.com/labor-city/.github/blob/main/ENGINEERING.md) · [Platform](https://github.com/labor-city/city) · [License](LICENSE)
